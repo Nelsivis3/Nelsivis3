@@ -12,7 +12,7 @@ Junior Full Stack Developer based in Argentina, specialized in Python and TypeSc
 ![Docker](https://img.shields.io/badge/Docker-1f2937?style=flat&logo=docker&logoColor=2496ED)
 
 #### 🌱 Currently learning
-Java, Bootstrap, .NET, #C. 
+Software Development, Databases & Algorithms
 
 #### 📫 Reach me at:
 [LinkedIn](https://www.linkedin.com/in/nelsonsivisstum1) • [Portfolio](https://nelsonsivisstum.pages.dev/) • [Email](nelsonsivisstum3@gmail.com)
