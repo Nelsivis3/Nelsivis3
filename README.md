@@ -1,16 +1,18 @@
-## Hi there 👋
+### 👋 Hi, I'm Nelson Sivisstum
 
-<!--
-**Nelsivis3/Nelsivis3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Full Stack Developer based in Argentina, specialized in Python and TypeScript. I love building responsive web apps, automated workflows, and clean backend solutions.
 
-Here are some ideas to get you started:
+#### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-1f2937?style=flat&logo=python&logoColor=3776AB)
+![TypeScript](https://img.shields.io/badge/TypeScript-1f2937?style=flat&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-1f2937?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-1f2937?style=flat&logo=node.js&logoColor=339933)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2937?style=flat&logo=postgresql&logoColor=4169E1)
+![Git](https://img.shields.io/badge/Git-1f2937?style=flat&logo=git&logoColor=F05032)
+![Docker](https://img.shields.io/badge/Docker-1f2937?style=flat&logo=docker&logoColor=2496ED)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🌱 Currently learning
+Java, Bootstrap, .NET, #C. 
+
+#### 📫 Reach me at:
+[LinkedIn](https://www.linkedin.com/in/nelsonsivisstum1) • [Portfolio](https://nelsonsivisstum.pages.dev/) • [Email](nelsonsivisstum3@gmail.com)
